@@ -71,7 +71,7 @@
             "open_issues": 43,
             "owner": "ntucllab",
             "repo": "libact",
-            "stars": 794,
+            "stars": 795,
             "topics": [
               "active-learning",
               "machine-learning",
@@ -197,7 +197,7 @@
             "open_issues": 1,
             "owner": "IBM",
             "repo": "low-resource-text-classification-framework",
-            "stars": 101,
+            "stars": 102,
             "topics": []
           },
           "first_seen": "2026-08-28T20:42:40.944Z"
@@ -218,7 +218,7 @@
             "open_issues": 17,
             "owner": "webis-de",
             "repo": "small-text",
-            "stars": 646,
+            "stars": 647,
             "topics": [
               "active-learning",
               "deep-learning",
@@ -334,7 +334,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T06:34:06.071Z",
+    "last_updated": "2026-12-03T10:59:33.931Z",
     "original_repository_info": {
       "archived": false,
       "description": "Everything you need about Active Learning (AL).",
@@ -346,7 +346,7 @@
       "open_issues": 2,
       "owner": "SupeRuier",
       "repo": "awesome-active-learning",
-      "stars": 1014,
+      "stars": 1015,
       "topics": [
         "active-learning",
         "awesome",
