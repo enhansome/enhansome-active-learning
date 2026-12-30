@@ -19,7 +19,7 @@
             "open_issues": 2,
             "owner": "google",
             "repo": "active-learning",
-            "stars": 1161,
+            "stars": 1160,
             "topics": []
           },
           "first_seen": "2026-08-28T20:42:40.944Z"
@@ -40,7 +40,7 @@
             "open_issues": 109,
             "owner": "modAL-python",
             "repo": "modAL",
-            "stars": 2375,
+            "stars": 2377,
             "topics": [
               "active-learning",
               "active-learning-module",
@@ -144,7 +144,7 @@
             "open_issues": 0,
             "owner": "ej0cl6",
             "repo": "deep-active-learning",
-            "stars": 850,
+            "stars": 851,
             "topics": [
               "active-learning",
               "deep-active-learning"
@@ -164,7 +164,7 @@
             "id": 211948492,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T20:28:40Z",
+            "last_commit": "2026-12-11T17:45:10Z",
             "open_issues": 22,
             "owner": "baal-org",
             "repo": "baal",
@@ -195,7 +195,7 @@
             "license": "Apache-2.0",
             "last_commit": "2022-03-09T14:58:47Z",
             "open_issues": 1,
-            "owner": "IBM",
+            "owner": "IBM-Labs",
             "repo": "low-resource-text-classification-framework",
             "stars": 102,
             "topics": []
@@ -214,11 +214,11 @@
             "id": 370275343,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-15T21:25:46Z",
+            "last_commit": "2026-12-28T22:07:31Z",
             "open_issues": 17,
             "owner": "webis-de",
             "repo": "small-text",
-            "stars": 647,
+            "stars": 649,
             "topics": [
               "active-learning",
               "deep-learning",
@@ -253,7 +253,7 @@
             "open_issues": 12,
             "owner": "PatrickZH",
             "repo": "DeepCore",
-            "stars": 261,
+            "stars": 260,
             "topics": []
           },
           "first_seen": "2026-08-28T20:42:40.944Z"
@@ -295,7 +295,7 @@
             "open_issues": 2,
             "owner": "SineZHAN",
             "repo": "deepALplus",
-            "stars": 182,
+            "stars": 183,
             "topics": []
           },
           "first_seen": "2026-08-28T20:42:40.944Z"
@@ -334,7 +334,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-03T10:59:33.931Z",
+    "last_updated": "2026-12-30T04:02:15.191Z",
     "original_repository_info": {
       "archived": false,
       "description": "Everything you need about Active Learning (AL).",
@@ -346,7 +346,7 @@
       "open_issues": 2,
       "owner": "SupeRuier",
       "repo": "awesome-active-learning",
-      "stars": 1015,
+      "stars": 1019,
       "topics": [
         "active-learning",
         "awesome",
